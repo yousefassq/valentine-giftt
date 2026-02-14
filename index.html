@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Gift ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to bottom right, #ffb6c1, #ff69b4);
+            font-family: 'Arial', sans-serif;
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 22px;
+            margin-bottom: 30px;
+        }
+        .button {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #ff1493;
+            color: white;
+            text-decoration: none;
+            font-size: 22px;
+            border-radius: 15px;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .button:hover {
+            background-color: #ff69b4;
+        }
+        .heart {
+            font-size: 70px;
+            animation: beat 1s infinite;
+        }
+        @keyframes beat {
+            0%,100%{transform: scale(1);}
+            50%{transform: scale(1.2);}
+        }
+        #messages {
+            display: none;
+            margin-top: 30px;
+        }
+        .message {
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+            font-size: 20px;
+            line-height: 1.6;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="home">
+        <div class="heart">❤️</div>
+        <h1>Happy Valentine Day Adrishhh!</h1>
+        <p>You have a special gift waiting for you 💌</p>
+        <div class="button" onclick="showMessages()">Click here for gift 🎁</div>
+    </div>
+
+    <div id="messages">
+        <h1>Your Messages</h1>
+        
+        <!-- Message 1 -->
+        <div class="message">
+            My dearest love, there are moments in life that feel like magic, and every time I am with you, I realize that you are the living proof of that magic. I remember the first time I saw you, the way your eyes lit up a room, and how your smile had the power to melt away all my worries. Each laugh we share echoes in my heart, leaving traces of warmth that I will carry forever. I think about every little thing you do – the way you tilt your head when you’re curious, the subtle gestures of kindness that often go unnoticed, the way your voice can calm the storms inside me. Being in love with you is not just about the happy moments, but also about feeling safe, understood, and truly seen. You have this extraordinary way of making ordinary days feel like precious gifts, and your presence turns every mundane moment into something unforgettable. When we walk together, talk, or simply sit in silence, I feel a connection that surpasses words. I promise to always be there for you, to celebrate your victories, and to comfort you during challenges. My heart belongs to you completely, with all its imperfections, with all its desires, with all its unwavering devotion. I love you not just for who you are, but for how I become when I am with you. Every thought of you is a reminder that love is patient, love is kind, and love is endless. I want to hold your hand through every season, whisper dreams into your ear, and create memories that will last lifetimes. I want you to feel cherished every single day, to know that there is a heart beating solely for you, devoted, loyal, and endlessly grateful for the gift of you. Every morning I wake with the thought of you, every night I sleep with a prayer for your happiness. You are my home, my sanctuary, and the most beautiful chapter of my life. Nothing could ever diminish the love I feel, and nothing will ever make me stop treasuring every single moment I have with you. 💖
+        </div>
+        
+        <!-- Message 2 -->
+        <div class="message">
+            Sweetheart, as I write these words, I am overwhelmed by the depth of my feelings for you. Your laughter is a melody that soothes the deepest corners of my soul, and your presence is a light that guides me through the darkest paths. I remember our quiet evenings, the way your hand fits perfectly in mine, and the conversations that go on for hours, touching dreams, fears, and hopes. You are not just my love; you are my confidant, my partner, my best friend, and my safe haven. Every story we share, every secret we whisper, and every tear we wipe away together strengthens the invisible threads that bind our hearts. I think of all the little things: how you tuck your hair behind your ear, how your eyes sparkle when you talk about what you love, the warmth of your hugs, and the comfort in your silence. I want to be the reason you smile every morning, the reason you feel safe when storms come, and the one who stands by you unconditionally. With every heartbeat, I find myself falling deeper, discovering new ways to adore you, cherishing the person you are and the life we are building together. No words can fully encompass the joy, peace, and passion you bring into my life. I vow to protect you, to honor you, to laugh with you, to cry with you, and to love you in ways that will never fade. You are the most precious soul I have ever known, and my love for you is boundless, unwavering, and eternal. I want to make you feel celebrated, appreciated, and adored every single day. I want our story to be a tapestry of love, patience, laughter, adventure, and mutual understanding. Together, we create a world filled with warmth, tenderness, and infinite love. You are the reason my heart beats, my mind dreams, and my spirit sings. 🌹
+        </div>
+        
+        <!-- Message 3 -->
+        <div class="message">
+            Darling, every thought of you brings a flood of emotions that words can scarcely capture. From the very moment you entered my life, I knew that nothing would ever be the same. You awaken in me feelings that are pure, intense, and all-encompassing. The quiet mornings, the shared glances, the laughter that fills the spaces between us – they are treasures that I hold closer than anything else. I imagine our journey together, the endless adventures, the whispered secrets, the tears and the laughter that shape our lives. I promise to walk beside you through every challenge, to lift you when you feel weary, to celebrate every joy, and to remind you constantly of the immeasurable love I have for you. Your happiness is my mission, your dreams are my inspiration, and your heart is my sanctuary. I want to create countless memories with you, to explore the world, to build a home filled with laughter and warmth, and to remind you every single day how extraordinary you are. The love I feel for you is not fleeting or shallow; it is vast, eternal, patient, and endlessly devoted. I am yours completely, and I will cherish, honor, and protect you with every ounce of my being. Each day with you is a blessing, a gift, and a miracle. You have transformed my world in ways I could never have imagined, filling it with light, joy, and hope. No matter where life takes us, I will be there, loving you fiercely, supporting you endlessly, and treasuring every heartbeat we share. You are my everything, my forever, my heart, and my soul. ✨
+        </div>
+        
+    </div>
+
+    <script>
+        function showMessages() {
+            document.getElementById('home').style.display = 'none';
+            document.getElementById('messages').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
